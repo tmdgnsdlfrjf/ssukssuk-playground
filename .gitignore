@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 dist/
 release/
 signing/
@@ -7,3 +7,4 @@ signing/
 keystore.properties
 fonts-src/.chars.txt
 .DS_Store
+__pycache__/

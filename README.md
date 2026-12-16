@@ -19,6 +19,8 @@ npm run dev
 
 웹 빌드: `npm run build` (먼저 `pyftsubset`으로 글꼴을 줄입니다. fonttools와 brotli가 필요합니다.)
 
+따라쓰기 화살표(획순)는 `tools/stroke_spec.py`에 적고 `python3 tools/build_strokes.py`로 `src/strokes.json`을 다시 만듭니다. (Pillow, numpy, scipy, scikit-image 필요)
+
 `main` 브랜치에 푸시하면 GitHub Actions가 웹앱을 GitHub Pages에 배포합니다.
 
 ## 안드로이드 APK
