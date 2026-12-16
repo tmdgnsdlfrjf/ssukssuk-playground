@@ -8,3 +8,6 @@ keystore.properties
 fonts-src/.chars.txt
 .DS_Store
 __pycache__/
+
+# home-only build: character pictures that must never be published
+private/

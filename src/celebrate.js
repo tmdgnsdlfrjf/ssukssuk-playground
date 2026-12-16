@@ -1,5 +1,6 @@
 import { h } from './lib.js';
 import { sayKo, sfx } from './sound.js';
+import { currentBuddy, buddyCheer, buddyHop } from './buddy.js';
 
 const PRAISE = ['참 잘했어요!', '최고예요!', '멋져요!', '우와, 대단해요!', '정말 잘했어요!'];
 
@@ -20,6 +21,7 @@ function confetti(layer, n = 28) {
 export function miniCheer(text = '잘했어요!') {
   sfx.good();
   sayKo(text);
+  buddyHop();
   const el = h('div', { class: 'mini-cheer' }, h('span', {}, '⭐'), text);
   document.body.append(el);
   setTimeout(() => el.remove(), 1300);
@@ -29,7 +31,10 @@ export function miniCheer(text = '잘했어요!') {
 export function celebrate({ sticker, isNew, onAgain, onNext, nextLabel = '다음' }) {
   const praise = PRAISE[Math.floor(Math.random() * PRAISE.length)];
   sfx.win();
-  setTimeout(() => sayKo(isNew ? `${praise} 스티커를 받았어요!` : praise), 350);
+  const buddy = currentBuddy();
+  const said = buddy ? buddyCheer(buddy) : praise;
+  const got = sticker && sticker.buddy ? `${sticker.word} 스티커를 받았어요!` : '스티커를 받았어요!';
+  setTimeout(() => sayKo(isNew ? `${said} ${got}` : said), 350);
   const layer = h('div', { class: 'confetti-layer' });
   confetti(layer);
   const close = () => overlay.remove();
@@ -40,6 +45,7 @@ export function celebrate({ sticker, isNew, onAgain, onNext, nextLabel = '다음
     h(
       'div',
       { class: 'celebrate-card' },
+      buddy ? h('img', { class: 'buddy-cheer', src: buddy.img, alt: '' }) : null,
       h('div', { class: 'celebrate-title' }, praise),
       sticker ? h('div', { class: 'sticker-pop' }, h('img', { src: sticker.img, alt: '' })) : h('div', { class: 'big-star' }, '⭐'),
       isNew ? h('div', { class: 'celebrate-sub' }, '스티커를 받았어요!') : null,

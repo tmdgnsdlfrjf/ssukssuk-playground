@@ -5,6 +5,7 @@ import { speak, sayKo, sayEn, sfx } from './sound.js';
 import { createTracer } from './trace.js';
 import { createColoring, PALETTE } from './coloring.js';
 import { celebrate, miniCheer } from './celebrate.js';
+import { BUDDIES, hasBuddies, currentBuddy, setBuddy, subject, buddyMini, buddyHop } from './buddy.js';
 import { Capacitor } from '@capacitor/core';
 import { App } from '@capacitor/app';
 
@@ -57,6 +58,14 @@ function neighbour(sec, it, d) {
   return items[i] ? itemId(items[i]) : null;
 }
 function stickerFor(sec, it, act, wi = 0) {
+  if (hasBuddies() && act !== 'color') {
+    const have = new Set(store.stickers().map((s) => s.buddy).filter(Boolean));
+    const left = BUDDIES.filter((b) => !have.has(b.id));
+    if (left.length) {
+      const b = left[Math.floor(Math.random() * left.length)];
+      return { img: b.img, word: b.name, lang: 'ko', buddy: b.id, t: Date.now() };
+    }
+  }
   if (sec === 'num') {
     const w = allWordPics[(it.n * 7 + Object.keys(ACT).indexOf(act) * 13) % allWordPics.length];
     return { img: w.img, word: w.w, lang: /[a-z]/i.test(w.w) ? 'en' : 'ko', t: Date.now() };
@@ -77,8 +86,11 @@ function home() {
     h('div', { class: 'home-big' }, big),
     h('div', { class: 'home-label' }, label));
 
+  const b = currentBuddy();
   return screen('home',
-    h('div', { class: 'home-title' }, h('span', {}, '쑥쑥'), ' 놀이터'),
+    h('div', { class: 'home-title' }, h('span', {}, '쑥쑥'), ' 놀이터',
+      b ? h('button', { class: 'buddy-home-btn', 'aria-label': '친구 고르기', onclick: () => { sfx.pop(); go('#/buddy'); } },
+        h('img', { class: 'buddy-home', src: b.img, alt: '' })) : null),
     h('div', { class: 'home-cards' },
       card('en', 'ABC', '영어', data.en[0].words[0].img, '영어 놀이'),
       card('ko', '가나다', '한글', data.ko[0].words[0].img, '한글 놀이'),
@@ -153,6 +165,7 @@ function traceScreen(sec, it) {
   const back = `#/${sec}/${id}`;
   const tracer = createTracer({
     glyphs, font,
+    onStroke: () => buddyHop(),
     onGlyphDone: (g, i, isLast) => {
       if (sec === 'en') sayEn(g === g.toUpperCase() ? `big ${g}` : `small ${g}`);
       else sayItem(sec, it);
@@ -174,7 +187,7 @@ function traceScreen(sec, it) {
   return screen(`activity trace-screen theme-bg-${SECTIONS[sec].color}`,
     topbar('✏️ 따라 쓰기', back, SECTIONS[sec].color),
     h('main', { class: 'act-main' }, tracer.el),
-    h('footer', { class: 'act-foot' }, tracer.dots,
+    h('footer', { class: 'act-foot' }, buddyMini(), tracer.dots,
       h('button', { class: 'btn btn-soft', onclick: () => tracer.clear() }, '🧽 지우기')),
   );
 }
@@ -277,7 +290,7 @@ function countScreen(it) {
   return screen('activity count-screen theme-bg-blue',
     topbar(`👆 ${n} 세어 보기`, `#/num/${n}`, 'blue'),
     h('main', { class: 'act-main count-main' }, field),
-    h('footer', { class: 'act-foot' }, status, choices));
+    h('footer', { class: 'act-foot' }, buddyMini(), status, choices));
 }
 
 function findScreen(it) {
@@ -317,14 +330,22 @@ function findScreen(it) {
   return screen('activity find-screen theme-bg-blue',
     topbar(`🔍 ${n} 찾기`, `#/num/${n}`, 'blue'),
     h('main', { class: 'act-main' }, field),
-    h('footer', { class: 'act-foot' }, status));
+    h('footer', { class: 'act-foot' }, buddyMini(), status));
 }
 
 function stickers() {
   const list = store.stickers();
+  const have = new Set(list.map((s) => s.buddy).filter(Boolean));
+  const friends = hasBuddies()
+    ? h('section', { class: 'friend-dex' },
+      h('p', { class: 'sticker-count' }, `친구 ${have.size} / ${BUDDIES.length}`),
+      h('div', { class: 'friend-row' }, BUDDIES.map((b) => have.has(b.id)
+        ? h('button', { class: 'friend got', onclick: (e) => { bounce(e.currentTarget); sayKo(b.name); } }, h('img', { src: b.img, alt: '' }))
+        : h('div', { class: 'friend' }, h('img', { src: b.img, alt: '' })))))
+    : null;
   return screen('grid',
     topbar('⭐ 내 스티커', '#/', 'purple'),
-    h('main', { class: 'scroll' },
+    h('main', { class: 'scroll' }, friends,
       list.length
         ? [h('p', { class: 'sticker-count' }, `스티커 ${list.length}개를 모았어요!`),
           h('div', { class: 'sticker-book' }, list.map((s) =>
@@ -333,12 +354,30 @@ function stickers() {
         : h('div', { class: 'empty' }, h('div', { class: 'big-star' }, '⭐'), '놀이를 끝내면 스티커를 받아요!')));
 }
 
+function buddyPick() {
+  const cur = currentBuddy();
+  return screen('grid',
+    topbar('💛 친구 고르기', '#/', 'purple'),
+    h('main', { class: 'scroll' },
+      h('div', { class: 'buddy-pick' }, BUDDIES.map((b) =>
+        h('button', {
+          class: 'buddy-card' + (cur && cur.id === b.id ? ' on' : ''),
+          onclick: (e) => {
+            setBuddy(b.id); sfx.good(); bounce(e.currentTarget);
+            sayKo(`${subject(b.name)} 같이 놀재요!`);
+            document.querySelectorAll('.buddy-card').forEach((c) => c.classList.toggle('on', c === e.currentTarget));
+            setTimeout(() => go('#/'), 1100);
+          },
+        }, h('img', { src: b.img, alt: '' }))))));
+}
+
 // ---------- router ----------
 function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   const [sec, id, act, sub] = parts;
   if (!sec) return home();
   if (sec === 'stickers') return stickers();
+  if (sec === 'buddy' && hasBuddies()) return buddyPick();
   if (!SECTIONS[sec]) return home();
   if (!id) return grid(sec);
   const it = itemOf(sec, id);

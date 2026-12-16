@@ -227,3 +227,24 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 @keyframes shake { 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
 .loading { font-size: 64px; margin: auto; animation: wiggle 1s infinite; }
 .celebrate-btns button:disabled { opacity: .6; }
+
+/* ---------- play buddy (home build only) ---------- */
+.home-title { position: relative; }
+.buddy-home-btn { display: inline-block; vertical-align: middle; margin-left: .2em; background: none; border: 0; padding: 0; }
+.buddy-home { height: clamp(70px, 14vh, 130px); width: auto; filter: drop-shadow(0 5px 0 rgba(59,42,85,.18)); animation: buddy-sway 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
+.buddy-mini { height: clamp(48px, 9vh, 84px); width: auto; filter: drop-shadow(0 3px 0 rgba(59,42,85,.15)); transform-origin: 50% 100%; }
+.buddy-home.hop, .buddy-mini.hop { animation: buddy-hop .7s cubic-bezier(.3, 1.6, .5, 1); }
+.buddy-cheer { position: absolute; left: -7%; top: -16%; pointer-events: none; height: min(26vw, 130px); width: auto; z-index: 3; transform-origin: 50% 100%; animation: buddy-in .6s cubic-bezier(.2, 1.6, .4, 1) both, buddy-hop .8s .7s ease-in-out 3; filter: drop-shadow(0 6px 0 rgba(59,42,85,.2)); }
+@keyframes buddy-sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes buddy-hop { 0%, 100% { transform: translateY(0) scale(1); } 35% { transform: translateY(-22%) scale(1.05); } 60% { transform: translateY(0) scale(1.08, .92); } }
+@keyframes buddy-in { from { transform: translateY(60%) scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
+.buddy-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(clamp(120px, 28vw, 180px), 1fr)); gap: 14px; }
+.buddy-card { aspect-ratio: 1; background: #fff; border: 4px solid #e6dcff; border-radius: 28px; padding: 10%; box-shadow: var(--shadow); }
+.buddy-card img { width: 100%; height: 100%; object-fit: contain; }
+.buddy-card.on { border-color: var(--yellow); background: #fff8d6; }
+.friend-dex { margin-bottom: 18px; }
+.friend-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.friend { width: clamp(64px, 16vw, 96px); height: clamp(64px, 16vw, 96px); background: #fff; border-radius: 50%; border: 3px dashed #d8ccf2; padding: 7px; }
+.friend img { display: block; width: 100%; height: 100%; object-fit: contain; filter: brightness(0) opacity(.28); }
+.friend.got { border: 3px solid var(--yellow); }
+.friend.got img { filter: drop-shadow(0 3px 0 rgba(0,0,0,.12)); }

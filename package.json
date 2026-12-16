@@ -1,13 +1,14 @@
 {
   "name": "kids-play",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite --host",
     "build": "python3 tools/subset_fonts.py && vite build",
     "preview": "vite preview --host",
-    "apk": "npm run build && npx cap sync android && cd android && ./gradlew assembleRelease"
+    "apk": "npm run build && npx cap sync android && cd android && ./gradlew assembleRelease",
+    "apk:home": "SSK_PRIVATE=1 npm run build && npx cap sync android && cd android && ./gradlew assembleRelease && mkdir -p ../release && cp app/build/outputs/apk/release/app-release.apk ../release/ssukssuk-home.apk"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.7.1",

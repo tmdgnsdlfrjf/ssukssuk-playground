@@ -5,7 +5,7 @@ import STROKES from './strokes.json';
 
 const INK = ['#ff6b9d', '#4d96ff', '#2fbf71', '#ff9f43', '#a26bff'];
 
-export function createTracer({ glyphs, font, onGlyphDone, onAllDone }) {
+export function createTracer({ glyphs, font, onGlyphDone, onAllDone, onStroke }) {
   const wrap = h('div', { class: 'trace-wrap' });
   const guide = h('canvas', { class: 'trace-guide' });
   const ink = h('canvas', { class: 'trace-ink' });
@@ -249,7 +249,7 @@ export function createTracer({ glyphs, font, onGlyphDone, onAllDone }) {
     if (cur !== before) {
       drawArrows();
       restartHint();
-      if (cur < paths.length) sfx.tap();
+      if (cur < paths.length) { sfx.tap(); onStroke && onStroke(cur); }
     }
   }
 

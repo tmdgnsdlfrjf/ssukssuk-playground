@@ -69,7 +69,7 @@ export const store = {
   markDone(key, sticker) {
     const isNew = !state.stickers[key];
     state.done[key] = Date.now();
-    if (sticker) state.stickers[key] = sticker;
+    if (sticker && !(state.stickers[key] && state.stickers[key].buddy)) state.stickers[key] = sticker;
     save();
     return isNew;
   },

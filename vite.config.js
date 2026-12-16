@@ -1,10 +1,37 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Home-only build (SSK_PRIVATE=1): adds the family's own buddy pictures from private/,
+// which is git-ignored and never part of the public site.
+const PRIVATE = process.env.SSK_PRIVATE === '1';
+const privDir = path.resolve('private');
+const buddies = PRIVATE && fs.existsSync(path.join(privDir, 'characters.json'))
+  ? JSON.parse(fs.readFileSync(path.join(privDir, 'characters.json'), 'utf8'))
+    .filter((b) => fs.existsSync(path.join(privDir, 'characters', b.file)))
+  : [];
+if (PRIVATE) console.log(`home build: ${buddies.length} buddies`);
+
+const copyBuddies = {
+  name: 'ssk-private-buddies',
+  apply: 'build',
+  writeBundle(opts) {
+    if (!buddies.length) return;
+    const out = path.join(opts.dir, 'assets', 'buddies');
+    fs.mkdirSync(out, { recursive: true });
+    for (const b of buddies) fs.copyFileSync(path.join(privDir, 'characters', b.file), path.join(out, b.file));
+  },
+};
 
 export default defineConfig({
   base: './',
   build: { assetsInlineLimit: 0, chunkSizeWarningLimit: 1500 },
+  define: {
+    __SSK_BUDDIES__: JSON.stringify(buddies.map((b) => ({ id: b.id, name: b.name, img: `assets/buddies/${b.file}` }))),
+  },
   plugins: [
+    copyBuddies,
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: null,

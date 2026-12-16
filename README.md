@@ -33,3 +33,17 @@ npm run apk
 
 릴리스 서명은 `signing/keystore.properties`(저장소에 올리지 않음)가 있을 때만 적용됩니다.
 같은 앱으로 업데이트하려면 처음 서명한 키를 계속 써야 합니다.
+
+## 집 전용 빌드 (선택)
+
+가족이 가진 캐릭터 그림을 넣은 APK를 따로 만들 수 있습니다. 그림과 목록은 `private/`에 두며, 이 폴더는 저장소에 올라가지 않습니다.
+
+- `private/characters.json`: `[{ "id": "...", "name": "...", "file": "....webp" }]`
+- `private/characters/*.webp`: 배경이 투명한 그림
+
+```bash
+npm run apk:home
+```
+
+결과물은 `release/ssukssuk-home.apk`입니다. 이 APK에는 그림이 들어 있으니 다른 사람에게 보내지 마세요.
+공개 웹사이트와 `npm run apk`에는 캐릭터가 들어가지 않습니다.
