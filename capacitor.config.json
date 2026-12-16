@@ -1,0 +1,6 @@
+{
+  "appId": "com.ssukssuk.playground",
+  "appName": "쑥쑥 놀이터",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#f6f1ff" }
+}

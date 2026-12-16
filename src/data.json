@@ -1,0 +1,2640 @@
+{
+ "en": [
+  {
+   "id": "a",
+   "upper": "A",
+   "lower": "a",
+   "words": [
+    {
+     "w": "Apple",
+     "img": "assets/en/a0.webp"
+    },
+    {
+     "w": "Ant",
+     "img": "assets/en/a1.webp"
+    },
+    {
+     "w": "Airplane",
+     "img": "assets/en/a2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Apple",
+     "img": "assets/color/en-a0.webp",
+     "size": [
+      460,
+      354
+     ]
+    },
+    {
+     "w": "Ant",
+     "img": "assets/color/en-a1.webp",
+     "size": [
+      438,
+      342
+     ]
+    },
+    {
+     "w": "Airplane",
+     "img": "assets/color/en-a2.webp",
+     "size": [
+      478,
+      329
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "upper": "B",
+   "lower": "b",
+   "words": [
+    {
+     "w": "Ball",
+     "img": "assets/en/b0.webp"
+    },
+    {
+     "w": "Bear",
+     "img": "assets/en/b1.webp"
+    },
+    {
+     "w": "Banana",
+     "img": "assets/en/b2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Ball",
+     "img": "assets/color/en-b0.webp",
+     "size": [
+      443,
+      355
+     ]
+    },
+    {
+     "w": "Bear",
+     "img": "assets/color/en-b1.webp",
+     "size": [
+      416,
+      384
+     ]
+    },
+    {
+     "w": "Bus",
+     "img": "assets/color/en-b2.webp",
+     "size": [
+      449,
+      370
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "upper": "C",
+   "lower": "c",
+   "words": [
+    {
+     "w": "Cat",
+     "img": "assets/en/c0.webp"
+    },
+    {
+     "w": "Car",
+     "img": "assets/en/c1.webp"
+    },
+    {
+     "w": "Cake",
+     "img": "assets/en/c2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Cat",
+     "img": "assets/color/en-c0.webp",
+     "size": [
+      436,
+      390
+     ]
+    },
+    {
+     "w": "Car",
+     "img": "assets/color/en-c1.webp",
+     "size": [
+      422,
+      388
+     ]
+    },
+    {
+     "w": "Cake",
+     "img": "assets/color/en-c2.webp",
+     "size": [
+      444,
+      356
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "upper": "D",
+   "lower": "d",
+   "words": [
+    {
+     "w": "Dog",
+     "img": "assets/en/d0.webp"
+    },
+    {
+     "w": "Duck",
+     "img": "assets/en/d1.webp"
+    },
+    {
+     "w": "Dinosaur",
+     "img": "assets/en/d2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Dog",
+     "img": "assets/color/en-d0.webp",
+     "size": [
+      439,
+      400
+     ]
+    },
+    {
+     "w": "Duck",
+     "img": "assets/color/en-d1.webp",
+     "size": [
+      421,
+      380
+     ]
+    },
+    {
+     "w": "Drum",
+     "img": "assets/color/en-d2.webp",
+     "size": [
+      436,
+      356
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "upper": "E",
+   "lower": "e",
+   "words": [
+    {
+     "w": "Elephant",
+     "img": "assets/en/e0.webp"
+    },
+    {
+     "w": "Egg",
+     "img": "assets/en/e1.webp"
+    },
+    {
+     "w": "Envelope",
+     "img": "assets/en/e2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Elephant",
+     "img": "assets/color/en-e0.webp",
+     "size": [
+      430,
+      347
+     ]
+    },
+    {
+     "w": "Egg",
+     "img": "assets/color/en-e1.webp",
+     "size": [
+      379,
+      348
+     ]
+    },
+    {
+     "w": "Ear",
+     "img": "assets/color/en-e2.webp",
+     "size": [
+      337,
+      341
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "upper": "F",
+   "lower": "f",
+   "words": [
+    {
+     "w": "Fish",
+     "img": "assets/en/f0.webp"
+    },
+    {
+     "w": "Frog",
+     "img": "assets/en/f1.webp"
+    },
+    {
+     "w": "Flower",
+     "img": "assets/en/f2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Fish",
+     "img": "assets/color/en-f0.webp",
+     "size": [
+      429,
+      355
+     ]
+    },
+    {
+     "w": "Frog",
+     "img": "assets/color/en-f1.webp",
+     "size": [
+      429,
+      349
+     ]
+    },
+    {
+     "w": "Flower",
+     "img": "assets/color/en-f2.webp",
+     "size": [
+      428,
+      344
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "upper": "G",
+   "lower": "g",
+   "words": [
+    {
+     "w": "Grape",
+     "img": "assets/en/g0.webp"
+    },
+    {
+     "w": "Guitar",
+     "img": "assets/en/g1.webp"
+    },
+    {
+     "w": "Gift",
+     "img": "assets/en/g2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Goat",
+     "img": "assets/color/en-g0.webp",
+     "size": [
+      445,
+      388
+     ]
+    },
+    {
+     "w": "Grape",
+     "img": "assets/color/en-g1.webp",
+     "size": [
+      397,
+      343
+     ]
+    },
+    {
+     "w": "Gift",
+     "img": "assets/color/en-g2.webp",
+     "size": [
+      467,
+      350
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "upper": "H",
+   "lower": "h",
+   "words": [
+    {
+     "w": "House",
+     "img": "assets/en/h0.webp"
+    },
+    {
+     "w": "Hat",
+     "img": "assets/en/h1.webp"
+    },
+    {
+     "w": "Heart",
+     "img": "assets/en/h2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Hat",
+     "img": "assets/color/en-h0.webp",
+     "size": [
+      478,
+      325
+     ]
+    },
+    {
+     "w": "House",
+     "img": "assets/color/en-h1.webp",
+     "size": [
+      447,
+      326
+     ]
+    },
+    {
+     "w": "Horse",
+     "img": "assets/color/en-h2.webp",
+     "size": [
+      464,
+      327
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "upper": "I",
+   "lower": "i",
+   "words": [
+    {
+     "w": "Ice Cream",
+     "img": "assets/en/i0.webp"
+    },
+    {
+     "w": "Igloo",
+     "img": "assets/en/i1.webp"
+    },
+    {
+     "w": "Insect",
+     "img": "assets/en/i2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Ice Cream",
+     "img": "assets/color/en-i0.webp",
+     "size": [
+      433,
+      351
+     ]
+    },
+    {
+     "w": "Igloo",
+     "img": "assets/color/en-i1.webp",
+     "size": [
+      448,
+      308
+     ]
+    },
+    {
+     "w": "Ink",
+     "img": "assets/color/en-i2.webp",
+     "size": [
+      471,
+      338
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "upper": "J",
+   "lower": "j",
+   "words": [
+    {
+     "w": "Juice",
+     "img": "assets/en/j0.webp"
+    },
+    {
+     "w": "Jellyfish",
+     "img": "assets/en/j1.webp"
+    },
+    {
+     "w": "Jet",
+     "img": "assets/en/j2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Jam",
+     "img": "assets/color/en-j0.webp",
+     "size": [
+      456,
+      343
+     ]
+    },
+    {
+     "w": "Juice",
+     "img": "assets/color/en-j1.webp",
+     "size": [
+      412,
+      336
+     ]
+    },
+    {
+     "w": "Jump",
+     "img": "assets/color/en-j2.webp",
+     "size": [
+      454,
+      333
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "upper": "K",
+   "lower": "k",
+   "words": [
+    {
+     "w": "Kite",
+     "img": "assets/en/k0.webp"
+    },
+    {
+     "w": "Key",
+     "img": "assets/en/k1.webp"
+    },
+    {
+     "w": "Kiwi",
+     "img": "assets/en/k2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Key",
+     "img": "assets/color/en-k0.webp",
+     "size": [
+      428,
+      318
+     ]
+    },
+    {
+     "w": "Kite",
+     "img": "assets/color/en-k1.webp",
+     "size": [
+      427,
+      332
+     ]
+    },
+    {
+     "w": "Kiwi",
+     "img": "assets/color/en-k2.webp",
+     "size": [
+      443,
+      351
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "upper": "L",
+   "lower": "l",
+   "words": [
+    {
+     "w": "Lion",
+     "img": "assets/en/l0.webp"
+    },
+    {
+     "w": "Lemon",
+     "img": "assets/en/l1.webp"
+    },
+    {
+     "w": "Leaf",
+     "img": "assets/en/l2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Lion",
+     "img": "assets/color/en-l0.webp",
+     "size": [
+      426,
+      342
+     ]
+    },
+    {
+     "w": "Leaf",
+     "img": "assets/color/en-l1.webp",
+     "size": [
+      416,
+      333
+     ]
+    },
+    {
+     "w": "Lemon",
+     "img": "assets/color/en-l2.webp",
+     "size": [
+      427,
+      328
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "upper": "M",
+   "lower": "m",
+   "words": [
+    {
+     "w": "Moon",
+     "img": "assets/en/m0.webp"
+    },
+    {
+     "w": "Monkey",
+     "img": "assets/en/m1.webp"
+    },
+    {
+     "w": "Mushroom",
+     "img": "assets/en/m2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Moon",
+     "img": "assets/color/en-m0.webp",
+     "size": [
+      437,
+      353
+     ]
+    },
+    {
+     "w": "Monkey",
+     "img": "assets/color/en-m1.webp",
+     "size": [
+      435,
+      357
+     ]
+    },
+    {
+     "w": "Milk",
+     "img": "assets/color/en-m2.webp",
+     "size": [
+      429,
+      359
+     ]
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "upper": "N",
+   "lower": "n",
+   "words": [
+    {
+     "w": "Nest",
+     "img": "assets/en/n0.webp"
+    },
+    {
+     "w": "Nose",
+     "img": "assets/en/n1.webp"
+    },
+    {
+     "w": "Net",
+     "img": "assets/en/n2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Nest",
+     "img": "assets/color/en-n0.webp",
+     "size": [
+      479,
+      380
+     ]
+    },
+    {
+     "w": "Nose",
+     "img": "assets/color/en-n1.webp",
+     "size": [
+      406,
+      353
+     ]
+    },
+    {
+     "w": "Net",
+     "img": "assets/color/en-n2.webp",
+     "size": [
+      458,
+      381
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o",
+   "upper": "O",
+   "lower": "o",
+   "words": [
+    {
+     "w": "Orange",
+     "img": "assets/en/o0.webp"
+    },
+    {
+     "w": "Owl",
+     "img": "assets/en/o1.webp"
+    },
+    {
+     "w": "Octopus",
+     "img": "assets/en/o2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Orange",
+     "img": "assets/color/en-o0.webp",
+     "size": [
+      462,
+      338
+     ]
+    },
+    {
+     "w": "Owl",
+     "img": "assets/color/en-o1.webp",
+     "size": [
+      469,
+      344
+     ]
+    },
+    {
+     "w": "Octopus",
+     "img": "assets/color/en-o2.webp",
+     "size": [
+      466,
+      344
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "upper": "P",
+   "lower": "p",
+   "words": [
+    {
+     "w": "Pig",
+     "img": "assets/en/p0.webp"
+    },
+    {
+     "w": "Pizza",
+     "img": "assets/en/p1.webp"
+    },
+    {
+     "w": "Penguin",
+     "img": "assets/en/p2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Pig",
+     "img": "assets/color/en-p0.webp",
+     "size": [
+      444,
+      361
+     ]
+    },
+    {
+     "w": "Pizza",
+     "img": "assets/color/en-p1.webp",
+     "size": [
+      432,
+      354
+     ]
+    },
+    {
+     "w": "Penguin",
+     "img": "assets/color/en-p2.webp",
+     "size": [
+      445,
+      408
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "upper": "Q",
+   "lower": "q",
+   "words": [
+    {
+     "w": "Queen",
+     "img": "assets/en/q0.webp"
+    },
+    {
+     "w": "Quilt",
+     "img": "assets/en/q1.webp"
+    },
+    {
+     "w": "Quail",
+     "img": "assets/en/q2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Queen",
+     "img": "assets/color/en-q0.webp",
+     "size": [
+      445,
+      373
+     ]
+    },
+    {
+     "w": "Quilt",
+     "img": "assets/color/en-q1.webp",
+     "size": [
+      444,
+      366
+     ]
+    },
+    {
+     "w": "Quiz",
+     "img": "assets/color/en-q2.webp",
+     "size": [
+      444,
+      389
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "upper": "R",
+   "lower": "r",
+   "words": [
+    {
+     "w": "Rabbit",
+     "img": "assets/en/r0.webp"
+    },
+    {
+     "w": "Rainbow",
+     "img": "assets/en/r1.webp"
+    },
+    {
+     "w": "Robot",
+     "img": "assets/en/r2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Rabbit",
+     "img": "assets/color/en-r0.webp",
+     "size": [
+      447,
+      416
+     ]
+    },
+    {
+     "w": "Robot",
+     "img": "assets/color/en-r1.webp",
+     "size": [
+      423,
+      412
+     ]
+    },
+    {
+     "w": "Rainbow",
+     "img": "assets/color/en-r2.webp",
+     "size": [
+      445,
+      369
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "upper": "S",
+   "lower": "s",
+   "words": [
+    {
+     "w": "Sun",
+     "img": "assets/en/s0.webp"
+    },
+    {
+     "w": "Star",
+     "img": "assets/en/s1.webp"
+    },
+    {
+     "w": "Strawberry",
+     "img": "assets/en/s2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Sun",
+     "img": "assets/color/en-s0.webp",
+     "size": [
+      447,
+      385
+     ]
+    },
+    {
+     "w": "Star",
+     "img": "assets/color/en-s1.webp",
+     "size": [
+      424,
+      368
+     ]
+    },
+    {
+     "w": "Snake",
+     "img": "assets/color/en-s2.webp",
+     "size": [
+      446,
+      360
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "upper": "T",
+   "lower": "t",
+   "words": [
+    {
+     "w": "Tiger",
+     "img": "assets/en/t0.webp"
+    },
+    {
+     "w": "Tree",
+     "img": "assets/en/t1.webp"
+    },
+    {
+     "w": "Train",
+     "img": "assets/en/t2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Tiger",
+     "img": "assets/color/en-t0.webp",
+     "size": [
+      438,
+      391
+     ]
+    },
+    {
+     "w": "Tree",
+     "img": "assets/color/en-t1.webp",
+     "size": [
+      422,
+      373
+     ]
+    },
+    {
+     "w": "Train",
+     "img": "assets/color/en-t2.webp",
+     "size": [
+      448,
+      362
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u",
+   "upper": "U",
+   "lower": "u",
+   "words": [
+    {
+     "w": "Umbrella",
+     "img": "assets/en/u0.webp"
+    },
+    {
+     "w": "Unicorn",
+     "img": "assets/en/u1.webp"
+    },
+    {
+     "w": "Uniform",
+     "img": "assets/en/u2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Umbrella",
+     "img": "assets/color/en-u0.webp",
+     "size": [
+      424,
+      391
+     ]
+    },
+    {
+     "w": "Unicorn",
+     "img": "assets/color/en-u1.webp",
+     "size": [
+      441,
+      386
+     ]
+    },
+    {
+     "w": "Uniform",
+     "img": "assets/color/en-u2.webp",
+     "size": [
+      440,
+      412
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "upper": "V",
+   "lower": "v",
+   "words": [
+    {
+     "w": "Violin",
+     "img": "assets/en/v0.webp"
+    },
+    {
+     "w": "Van",
+     "img": "assets/en/v1.webp"
+    },
+    {
+     "w": "Vase",
+     "img": "assets/en/v2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Violin",
+     "img": "assets/color/en-v0.webp",
+     "size": [
+      449,
+      377
+     ]
+    },
+    {
+     "w": "Van",
+     "img": "assets/color/en-v1.webp",
+     "size": [
+      443,
+      372
+     ]
+    },
+    {
+     "w": "Volcano",
+     "img": "assets/color/en-v2.webp",
+     "size": [
+      447,
+      388
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w",
+   "upper": "W",
+   "lower": "w",
+   "words": [
+    {
+     "w": "Whale",
+     "img": "assets/en/w0.webp"
+    },
+    {
+     "w": "Watch",
+     "img": "assets/en/w1.webp"
+    },
+    {
+     "w": "Watermelon",
+     "img": "assets/en/w2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Watermelon",
+     "img": "assets/color/en-w0.webp",
+     "size": [
+      450,
+      386
+     ]
+    },
+    {
+     "w": "Whale",
+     "img": "assets/color/en-w1.webp",
+     "size": [
+      444,
+      368
+     ]
+    },
+    {
+     "w": "Watch",
+     "img": "assets/color/en-w2.webp",
+     "size": [
+      439,
+      384
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "upper": "X",
+   "lower": "x",
+   "words": [
+    {
+     "w": "X-ray",
+     "img": "assets/en/x0.webp"
+    },
+    {
+     "w": "Xylophone",
+     "img": "assets/en/x1.webp"
+    },
+    {
+     "w": "Xmas Tree",
+     "img": "assets/en/x2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Xylophone",
+     "img": "assets/color/en-x0.webp",
+     "size": [
+      449,
+      389
+     ]
+    },
+    {
+     "w": "X-ray",
+     "img": "assets/color/en-x1.webp",
+     "size": [
+      443,
+      370
+     ]
+    },
+    {
+     "w": "Fox",
+     "img": "assets/color/en-x2.webp",
+     "size": [
+      445,
+      359
+     ]
+    }
+   ]
+  },
+  {
+   "id": "y",
+   "upper": "Y",
+   "lower": "y",
+   "words": [
+    {
+     "w": "Yacht",
+     "img": "assets/en/y0.webp"
+    },
+    {
+     "w": "Yo-yo",
+     "img": "assets/en/y1.webp"
+    },
+    {
+     "w": "Yak",
+     "img": "assets/en/y2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Yellow",
+     "img": "assets/color/en-y0.webp",
+     "size": [
+      449,
+      373
+     ]
+    },
+    {
+     "w": "Yogurt",
+     "img": "assets/color/en-y1.webp",
+     "size": [
+      438,
+      364
+     ]
+    },
+    {
+     "w": "Yo-yo",
+     "img": "assets/color/en-y2.webp",
+     "size": [
+      448,
+      371
+     ]
+    }
+   ]
+  },
+  {
+   "id": "z",
+   "upper": "Z",
+   "lower": "z",
+   "words": [
+    {
+     "w": "Zebra",
+     "img": "assets/en/z0.webp"
+    },
+    {
+     "w": "Zoo",
+     "img": "assets/en/z1.webp"
+    },
+    {
+     "w": "Zipper",
+     "img": "assets/en/z2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "Zebra",
+     "img": "assets/color/en-z0.webp",
+     "size": [
+      449,
+      383
+     ]
+    },
+    {
+     "w": "Zoo",
+     "img": "assets/color/en-z1.webp",
+     "size": [
+      444,
+      389
+     ]
+    },
+    {
+     "w": "Zipper",
+     "img": "assets/color/en-z2.webp",
+     "size": [
+      441,
+      388
+     ]
+    }
+   ]
+  }
+ ],
+ "ko": [
+  {
+   "id": "k0",
+   "char": "ㄱ",
+   "name": "기역",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "고양이",
+     "img": "assets/ko/00-0.webp"
+    },
+    {
+     "w": "기차",
+     "img": "assets/ko/00-1.webp"
+    },
+    {
+     "w": "고래",
+     "img": "assets/ko/00-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "고양이",
+     "img": "assets/color/ko-00-0.webp",
+     "size": [
+      459,
+      387
+     ]
+    },
+    {
+     "w": "기차",
+     "img": "assets/color/ko-00-1.webp",
+     "size": [
+      474,
+      386
+     ]
+    },
+    {
+     "w": "고래",
+     "img": "assets/color/ko-00-2.webp",
+     "size": [
+      449,
+      381
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "char": "ㄴ",
+   "name": "니은",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "나비",
+     "img": "assets/ko/01-0.webp"
+    },
+    {
+     "w": "나무",
+     "img": "assets/ko/01-1.webp"
+    },
+    {
+     "w": "노루",
+     "img": "assets/ko/01-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "나비",
+     "img": "assets/color/ko-01-0.webp",
+     "size": [
+      469,
+      351
+     ]
+    },
+    {
+     "w": "나무",
+     "img": "assets/color/ko-01-1.webp",
+     "size": [
+      386,
+      378
+     ]
+    },
+    {
+     "w": "노루",
+     "img": "assets/color/ko-01-2.webp",
+     "size": [
+      414,
+      373
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "char": "ㄷ",
+   "name": "디귿",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "달팽이",
+     "img": "assets/ko/02-0.webp"
+    },
+    {
+     "w": "도토리",
+     "img": "assets/ko/02-1.webp"
+    },
+    {
+     "w": "도넛",
+     "img": "assets/ko/02-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "달팽이",
+     "img": "assets/color/ko-02-0.webp",
+     "size": [
+      465,
+      345
+     ]
+    },
+    {
+     "w": "도토리",
+     "img": "assets/color/ko-02-1.webp",
+     "size": [
+      448,
+      349
+     ]
+    },
+    {
+     "w": "도넛",
+     "img": "assets/color/ko-02-2.webp",
+     "size": [
+      462,
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "char": "ㄹ",
+   "name": "리을",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "라디오",
+     "img": "assets/ko/03-0.webp"
+    },
+    {
+     "w": "로봇",
+     "img": "assets/ko/03-1.webp"
+    },
+    {
+     "w": "레몬",
+     "img": "assets/ko/03-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "라디오",
+     "img": "assets/color/ko-03-0.webp",
+     "size": [
+      471,
+      365
+     ]
+    },
+    {
+     "w": "로봇",
+     "img": "assets/color/ko-03-1.webp",
+     "size": [
+      428,
+      375
+     ]
+    },
+    {
+     "w": "레몬",
+     "img": "assets/color/ko-03-2.webp",
+     "size": [
+      462,
+      361
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "char": "ㅁ",
+   "name": "미음",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "모자",
+     "img": "assets/ko/04-0.webp"
+    },
+    {
+     "w": "문어",
+     "img": "assets/ko/04-1.webp"
+    },
+    {
+     "w": "머핀",
+     "img": "assets/ko/04-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "모자",
+     "img": "assets/color/ko-04-0.webp",
+     "size": [
+      450,
+      281
+     ]
+    },
+    {
+     "w": "문어",
+     "img": "assets/color/ko-04-1.webp",
+     "size": [
+      454,
+      314
+     ]
+    },
+    {
+     "w": "머핀",
+     "img": "assets/color/ko-04-2.webp",
+     "size": [
+      430,
+      308
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "char": "ㅂ",
+   "name": "비읍",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "바나나",
+     "img": "assets/ko/05-0.webp"
+    },
+    {
+     "w": "버스",
+     "img": "assets/ko/05-1.webp"
+    },
+    {
+     "w": "보트",
+     "img": "assets/ko/05-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "바나나",
+     "img": "assets/color/ko-05-0.webp",
+     "size": [
+      454,
+      352
+     ]
+    },
+    {
+     "w": "버스",
+     "img": "assets/color/ko-05-1.webp",
+     "size": [
+      471,
+      347
+     ]
+    },
+    {
+     "w": "보트",
+     "img": "assets/color/ko-05-2.webp",
+     "size": [
+      473,
+      367
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "char": "ㅅ",
+   "name": "시옷",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "사과",
+     "img": "assets/ko/06-0.webp"
+    },
+    {
+     "w": "시계",
+     "img": "assets/ko/06-1.webp"
+    },
+    {
+     "w": "수박",
+     "img": "assets/ko/06-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "사과",
+     "img": "assets/color/ko-06-0.webp",
+     "size": [
+      446,
+      395
+     ]
+    },
+    {
+     "w": "시계",
+     "img": "assets/color/ko-06-1.webp",
+     "size": [
+      440,
+      378
+     ]
+    },
+    {
+     "w": "수박",
+     "img": "assets/color/ko-06-2.webp",
+     "size": [
+      441,
+      402
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "char": "ㅇ",
+   "name": "이응",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "오이",
+     "img": "assets/ko/07-0.webp"
+    },
+    {
+     "w": "우유",
+     "img": "assets/ko/07-1.webp"
+    },
+    {
+     "w": "여우",
+     "img": "assets/ko/07-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "오이",
+     "img": "assets/color/ko-07-0.webp",
+     "size": [
+      456,
+      355
+     ]
+    },
+    {
+     "w": "우유",
+     "img": "assets/color/ko-07-1.webp",
+     "size": [
+      432,
+      352
+     ]
+    },
+    {
+     "w": "여우",
+     "img": "assets/color/ko-07-2.webp",
+     "size": [
+      460,
+      351
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "char": "ㅈ",
+   "name": "지읒",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "자동차",
+     "img": "assets/ko/08-0.webp"
+    },
+    {
+     "w": "지렁이",
+     "img": "assets/ko/08-1.webp"
+    },
+    {
+     "w": "지구",
+     "img": "assets/ko/08-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "자동차",
+     "img": "assets/color/ko-08-0.webp",
+     "size": [
+      464,
+      313
+     ]
+    },
+    {
+     "w": "지렁이",
+     "img": "assets/color/ko-08-1.webp",
+     "size": [
+      464,
+      319
+     ]
+    },
+    {
+     "w": "지구",
+     "img": "assets/color/ko-08-2.webp",
+     "size": [
+      467,
+      353
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "char": "ㅊ",
+   "name": "치읓",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "치즈",
+     "img": "assets/ko/09-0.webp"
+    },
+    {
+     "w": "차",
+     "img": "assets/ko/09-1.webp"
+    },
+    {
+     "w": "초코",
+     "img": "assets/ko/09-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "치즈",
+     "img": "assets/color/ko-09-0.webp",
+     "size": [
+      423,
+      337
+     ]
+    },
+    {
+     "w": "차",
+     "img": "assets/color/ko-09-1.webp",
+     "size": [
+      450,
+      326
+     ]
+    },
+    {
+     "w": "초코",
+     "img": "assets/color/ko-09-2.webp",
+     "size": [
+      446,
+      347
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "char": "ㅋ",
+   "name": "키읔",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "키위",
+     "img": "assets/ko/10-0.webp"
+    },
+    {
+     "w": "커피",
+     "img": "assets/ko/10-1.webp"
+    },
+    {
+     "w": "코끼리",
+     "img": "assets/ko/10-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "키위",
+     "img": "assets/color/ko-10-0.webp",
+     "size": [
+      447,
+      339
+     ]
+    },
+    {
+     "w": "커피",
+     "img": "assets/color/ko-10-1.webp",
+     "size": [
+      462,
+      339
+     ]
+    },
+    {
+     "w": "코끼리",
+     "img": "assets/color/ko-10-2.webp",
+     "size": [
+      464,
+      339
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "char": "ㅌ",
+   "name": "티읕",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "토끼",
+     "img": "assets/ko/11-0.webp"
+    },
+    {
+     "w": "토마토",
+     "img": "assets/ko/11-1.webp"
+    },
+    {
+     "w": "텔레비전",
+     "img": "assets/ko/11-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "토끼",
+     "img": "assets/color/ko-11-0.webp",
+     "size": [
+      457,
+      366
+     ]
+    },
+    {
+     "w": "토마토",
+     "img": "assets/color/ko-11-1.webp",
+     "size": [
+      444,
+      348
+     ]
+    },
+    {
+     "w": "텔레비전",
+     "img": "assets/color/ko-11-2.webp",
+     "size": [
+      464,
+      354
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "char": "ㅍ",
+   "name": "피읖",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "피자",
+     "img": "assets/ko/12-0.webp"
+    },
+    {
+     "w": "포도",
+     "img": "assets/ko/12-1.webp"
+    },
+    {
+     "w": "펭귄",
+     "img": "assets/ko/12-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "피자",
+     "img": "assets/color/ko-12-0.webp",
+     "size": [
+      450,
+      356
+     ]
+    },
+    {
+     "w": "포도",
+     "img": "assets/color/ko-12-1.webp",
+     "size": [
+      435,
+      360
+     ]
+    },
+    {
+     "w": "펭귄",
+     "img": "assets/color/ko-12-2.webp",
+     "size": [
+      456,
+      356
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "char": "ㅎ",
+   "name": "히읗",
+   "kind": "consonant",
+   "words": [
+    {
+     "w": "하늘",
+     "img": "assets/ko/13-0.webp"
+    },
+    {
+     "w": "호랑이",
+     "img": "assets/ko/13-1.webp"
+    },
+    {
+     "w": "하트",
+     "img": "assets/ko/13-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "하늘",
+     "img": "assets/color/ko-13-0.webp",
+     "size": [
+      468,
+      343
+     ]
+    },
+    {
+     "w": "호랑이",
+     "img": "assets/color/ko-13-1.webp",
+     "size": [
+      461,
+      342
+     ]
+    },
+    {
+     "w": "하트",
+     "img": "assets/color/ko-13-2.webp",
+     "size": [
+      461,
+      346
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k14",
+   "char": "ㄲ",
+   "name": "쌍기역",
+   "kind": "double",
+   "words": [
+    {
+     "w": "까치",
+     "img": "assets/ko/14-0.webp"
+    },
+    {
+     "w": "까마귀",
+     "img": "assets/ko/14-1.webp"
+    },
+    {
+     "w": "꼬마",
+     "img": "assets/ko/14-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "까치",
+     "img": "assets/color/ko-14-0.webp",
+     "size": [
+      442,
+      379
+     ]
+    },
+    {
+     "w": "까마귀",
+     "img": "assets/color/ko-14-1.webp",
+     "size": [
+      450,
+      368
+     ]
+    },
+    {
+     "w": "꼬마",
+     "img": "assets/color/ko-14-2.webp",
+     "size": [
+      442,
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k15",
+   "char": "ㄸ",
+   "name": "쌍디귿",
+   "kind": "double",
+   "words": [
+    {
+     "w": "딸기",
+     "img": "assets/ko/15-0.webp"
+    },
+    {
+     "w": "땅콩",
+     "img": "assets/ko/15-1.webp"
+    },
+    {
+     "w": "땅",
+     "img": "assets/ko/15-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "딸기",
+     "img": "assets/color/ko-15-0.webp",
+     "size": [
+      449,
+      350
+     ]
+    },
+    {
+     "w": "땅콩",
+     "img": "assets/color/ko-15-1.webp",
+     "size": [
+      432,
+      353
+     ]
+    },
+    {
+     "w": "땅",
+     "img": "assets/color/ko-15-2.webp",
+     "size": [
+      467,
+      350
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k16",
+   "char": "ㅃ",
+   "name": "쌍비읍",
+   "kind": "double",
+   "words": [
+    {
+     "w": "빵",
+     "img": "assets/ko/16-0.webp"
+    },
+    {
+     "w": "뿔",
+     "img": "assets/ko/16-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "빵",
+     "img": "assets/color/ko-16-0.webp",
+     "size": [
+      461,
+      351
+     ]
+    },
+    {
+     "w": "뿔",
+     "img": "assets/color/ko-16-2.webp",
+     "size": [
+      473,
+      357
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k17",
+   "char": "ㅆ",
+   "name": "쌍시옷",
+   "kind": "double",
+   "words": [
+    {
+     "w": "쌀",
+     "img": "assets/ko/17-0.webp"
+    },
+    {
+     "w": "쓰기",
+     "img": "assets/ko/17-1.webp"
+    },
+    {
+     "w": "쓰레기",
+     "img": "assets/ko/17-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "쌀",
+     "img": "assets/color/ko-17-0.webp",
+     "size": [
+      454,
+      358
+     ]
+    },
+    {
+     "w": "쓰기",
+     "img": "assets/color/ko-17-1.webp",
+     "size": [
+      441,
+      365
+     ]
+    },
+    {
+     "w": "쓰레기",
+     "img": "assets/color/ko-17-2.webp",
+     "size": [
+      452,
+      373
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k18",
+   "char": "ㅉ",
+   "name": "쌍지읒",
+   "kind": "double",
+   "words": [
+    {
+     "w": "찌개",
+     "img": "assets/ko/18-0.webp"
+    },
+    {
+     "w": "쭈꾸미",
+     "img": "assets/ko/18-1.webp"
+    },
+    {
+     "w": "쫄면",
+     "img": "assets/ko/18-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "찌개",
+     "img": "assets/color/ko-18-0.webp",
+     "size": [
+      444,
+      378
+     ]
+    },
+    {
+     "w": "쭈꾸미",
+     "img": "assets/color/ko-18-1.webp",
+     "size": [
+      429,
+      385
+     ]
+    },
+    {
+     "w": "쫄면",
+     "img": "assets/color/ko-18-2.webp",
+     "size": [
+      446,
+      365
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k19",
+   "char": "ㅏ",
+   "name": "아",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "아기",
+     "img": "assets/ko/19-0.webp"
+    },
+    {
+     "w": "가방",
+     "img": "assets/ko/19-1.webp"
+    },
+    {
+     "w": "가지",
+     "img": "assets/ko/19-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "아기",
+     "img": "assets/color/ko-19-0.webp",
+     "size": [
+      441,
+      407
+     ]
+    },
+    {
+     "w": "가방",
+     "img": "assets/color/ko-19-1.webp",
+     "size": [
+      432,
+      407
+     ]
+    },
+    {
+     "w": "가지",
+     "img": "assets/color/ko-19-2.webp",
+     "size": [
+      422,
+      404
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k20",
+   "char": "ㅑ",
+   "name": "야",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "야구",
+     "img": "assets/ko/20-0.webp"
+    },
+    {
+     "w": "양말",
+     "img": "assets/ko/20-1.webp"
+    },
+    {
+     "w": "야채",
+     "img": "assets/ko/20-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "야구",
+     "img": "assets/color/ko-20-0.webp",
+     "size": [
+      460,
+      372
+     ]
+    },
+    {
+     "w": "양말",
+     "img": "assets/color/ko-20-1.webp",
+     "size": [
+      467,
+      383
+     ]
+    },
+    {
+     "w": "야채",
+     "img": "assets/color/ko-20-2.webp",
+     "size": [
+      469,
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k21",
+   "char": "ㅓ",
+   "name": "어",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "어항",
+     "img": "assets/ko/21-0.webp"
+    },
+    {
+     "w": "거북이",
+     "img": "assets/ko/21-1.webp"
+    },
+    {
+     "w": "버섯",
+     "img": "assets/ko/21-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "언니",
+     "img": "assets/color/ko-21-0.webp",
+     "size": [
+      459,
+      394
+     ]
+    },
+    {
+     "w": "어른",
+     "img": "assets/color/ko-21-1.webp",
+     "size": [
+      468,
+      390
+     ]
+    },
+    {
+     "w": "어항",
+     "img": "assets/color/ko-21-2.webp",
+     "size": [
+      472,
+      373
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k22",
+   "char": "ㅕ",
+   "name": "여",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "여우",
+     "img": "assets/ko/22-0.webp"
+    },
+    {
+     "w": "겨울",
+     "img": "assets/ko/22-1.webp"
+    },
+    {
+     "w": "별",
+     "img": "assets/ko/22-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "여우",
+     "img": "assets/color/ko-22-0.webp",
+     "size": [
+      427,
+      344
+     ]
+    },
+    {
+     "w": "여름",
+     "img": "assets/color/ko-22-1.webp",
+     "size": [
+      429,
+      346
+     ]
+    },
+    {
+     "w": "여행",
+     "img": "assets/color/ko-22-2.webp",
+     "size": [
+      425,
+      333
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k23",
+   "char": "ㅗ",
+   "name": "오",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "오리",
+     "img": "assets/ko/23-0.webp"
+    },
+    {
+     "w": "고래",
+     "img": "assets/ko/23-1.webp"
+    },
+    {
+     "w": "토끼",
+     "img": "assets/ko/23-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "오리",
+     "img": "assets/color/ko-23-0.webp",
+     "size": [
+      470,
+      398
+     ]
+    },
+    {
+     "w": "고래",
+     "img": "assets/color/ko-23-1.webp",
+     "size": [
+      469,
+      393
+     ]
+    },
+    {
+     "w": "토끼",
+     "img": "assets/color/ko-23-2.webp",
+     "size": [
+      465,
+      399
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k24",
+   "char": "ㅛ",
+   "name": "요",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "요요",
+     "img": "assets/ko/24-0.webp"
+    },
+    {
+     "w": "요트",
+     "img": "assets/ko/24-1.webp"
+    },
+    {
+     "w": "요리",
+     "img": "assets/ko/24-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "요요",
+     "img": "assets/color/ko-24-0.webp",
+     "size": [
+      457,
+      371
+     ]
+    },
+    {
+     "w": "쇼핑",
+     "img": "assets/color/ko-24-1.webp",
+     "size": [
+      459,
+      373
+     ]
+    },
+    {
+     "w": "표범",
+     "img": "assets/color/ko-24-2.webp",
+     "size": [
+      464,
+      371
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k25",
+   "char": "ㅜ",
+   "name": "우",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "우산",
+     "img": "assets/ko/25-0.webp"
+    },
+    {
+     "w": "구름",
+     "img": "assets/ko/25-1.webp"
+    },
+    {
+     "w": "무",
+     "img": "assets/ko/25-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "우산",
+     "img": "assets/color/ko-25-0.webp",
+     "size": [
+      457,
+      385
+     ]
+    },
+    {
+     "w": "우유",
+     "img": "assets/color/ko-25-1.webp",
+     "size": [
+      443,
+      382
+     ]
+    },
+    {
+     "w": "거북이",
+     "img": "assets/color/ko-25-2.webp",
+     "size": [
+      459,
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k26",
+   "char": "ㅠ",
+   "name": "유",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "휴지",
+     "img": "assets/ko/26-0.webp"
+    },
+    {
+     "w": "유령",
+     "img": "assets/ko/26-1.webp"
+    },
+    {
+     "w": "유니콘",
+     "img": "assets/ko/26-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "휴지",
+     "img": "assets/color/ko-26-0.webp",
+     "size": [
+      465,
+      353
+     ]
+    },
+    {
+     "w": "유령",
+     "img": "assets/color/ko-26-1.webp",
+     "size": [
+      457,
+      373
+     ]
+    },
+    {
+     "w": "유니콘",
+     "img": "assets/color/ko-26-2.webp",
+     "size": [
+      467,
+      396
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k27",
+   "char": "ㅡ",
+   "name": "으",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "그네",
+     "img": "assets/ko/27-0.webp"
+    },
+    {
+     "w": "크레파스",
+     "img": "assets/ko/27-1.webp"
+    },
+    {
+     "w": "브로콜리",
+     "img": "assets/ko/27-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "크림",
+     "img": "assets/color/ko-27-0.webp",
+     "size": [
+      457,
+      378
+     ]
+    },
+    {
+     "w": "그릇",
+     "img": "assets/color/ko-27-1.webp",
+     "size": [
+      455,
+      350
+     ]
+    },
+    {
+     "w": "크레파스",
+     "img": "assets/color/ko-27-2.webp",
+     "size": [
+      472,
+      383
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k28",
+   "char": "ㅣ",
+   "name": "이",
+   "kind": "vowel",
+   "words": [
+    {
+     "w": "이불",
+     "img": "assets/ko/28-0.webp"
+    },
+    {
+     "w": "기차",
+     "img": "assets/ko/28-1.webp"
+    },
+    {
+     "w": "비행기",
+     "img": "assets/ko/28-2.webp"
+    }
+   ],
+   "colors": [
+    {
+     "w": "이불",
+     "img": "assets/color/ko-28-0.webp",
+     "size": [
+      430,
+      320
+     ]
+    },
+    {
+     "w": "기차",
+     "img": "assets/color/ko-28-1.webp",
+     "size": [
+      433,
+      334
+     ]
+    },
+    {
+     "w": "비행기",
+     "img": "assets/color/ko-28-2.webp",
+     "size": [
+      431,
+      320
+     ]
+    }
+   ]
+  }
+ ],
+ "num": [
+  {
+   "n": 1,
+   "native": "하나",
+   "sino": "일",
+   "eng": "one",
+   "banner": "assets/num/1.webp"
+  },
+  {
+   "n": 2,
+   "native": "둘",
+   "sino": "이",
+   "eng": "two",
+   "banner": "assets/num/2.webp"
+  },
+  {
+   "n": 3,
+   "native": "셋",
+   "sino": "삼",
+   "eng": "three",
+   "banner": "assets/num/3.webp"
+  },
+  {
+   "n": 4,
+   "native": "넷",
+   "sino": "사",
+   "eng": "four",
+   "banner": "assets/num/4.webp"
+  },
+  {
+   "n": 5,
+   "native": "다섯",
+   "sino": "오",
+   "eng": "five",
+   "banner": "assets/num/5.webp"
+  },
+  {
+   "n": 6,
+   "native": "여섯",
+   "sino": "육",
+   "eng": "six",
+   "banner": "assets/num/6.webp"
+  },
+  {
+   "n": 7,
+   "native": "일곱",
+   "sino": "칠",
+   "eng": "seven",
+   "banner": "assets/num/7.webp"
+  },
+  {
+   "n": 8,
+   "native": "여덟",
+   "sino": "팔",
+   "eng": "eight",
+   "banner": "assets/num/8.webp"
+  },
+  {
+   "n": 9,
+   "native": "아홉",
+   "sino": "구",
+   "eng": "nine",
+   "banner": "assets/num/9.webp"
+  },
+  {
+   "n": 10,
+   "native": "열",
+   "sino": "십",
+   "eng": "ten",
+   "banner": "assets/num/10.webp"
+  },
+  {
+   "n": 11,
+   "native": "열하나",
+   "sino": "십일",
+   "eng": "eleven",
+   "banner": "assets/num/11.webp"
+  },
+  {
+   "n": 12,
+   "native": "열둘",
+   "sino": "십이",
+   "eng": "twelve",
+   "banner": "assets/num/12.webp"
+  },
+  {
+   "n": 13,
+   "native": "열셋",
+   "sino": "십삼",
+   "eng": "thirteen",
+   "banner": "assets/num/13.webp"
+  },
+  {
+   "n": 14,
+   "native": "열넷",
+   "sino": "십사",
+   "eng": "fourteen",
+   "banner": "assets/num/14.webp"
+  },
+  {
+   "n": 15,
+   "native": "열다섯",
+   "sino": "십오",
+   "eng": "fifteen",
+   "banner": "assets/num/15.webp"
+  },
+  {
+   "n": 16,
+   "native": "열여섯",
+   "sino": "십육",
+   "eng": "sixteen",
+   "banner": "assets/num/16.webp"
+  },
+  {
+   "n": 17,
+   "native": "열일곱",
+   "sino": "십칠",
+   "eng": "seventeen",
+   "banner": "assets/num/17.webp"
+  },
+  {
+   "n": 18,
+   "native": "열여덟",
+   "sino": "십팔",
+   "eng": "eighteen",
+   "banner": "assets/num/18.webp"
+  },
+  {
+   "n": 19,
+   "native": "열아홉",
+   "sino": "십구",
+   "eng": "nineteen",
+   "banner": "assets/num/19.webp"
+  },
+  {
+   "n": 20,
+   "native": "스물",
+   "sino": "이십",
+   "eng": "twenty",
+   "banner": "assets/num/20.webp"
+  }
+ ]
+}
